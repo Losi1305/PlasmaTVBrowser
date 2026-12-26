@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">متصفح بلازما للتلفاز</string>
+    <string name="app_name_en">PlasmaTV Browser</string>
+    <string name="desktop_mode_on">سطح المكتب مفعّل</string>
+    <string name="desktop_mode_off">وضع الهاتف</string>
+</resources>

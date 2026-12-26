@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PlasmaTV" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/breeze_panel_solid</item>
+        <item name="android:colorPrimary">@color/breeze_accent</item>
+        <item name="android:colorPrimaryDark">@color/breeze_panel_solid</item>
+        <item name="android:colorAccent">@color/breeze_accent</item>
+        <item name="android:textColorPrimary">@color/breeze_text</item>
+        <item name="android:textColorSecondary">@color/breeze_text_secondary</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>

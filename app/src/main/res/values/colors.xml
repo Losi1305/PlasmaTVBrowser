@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Authentic KDE Plasma Breeze Dark Palette -->
+    <color name="breeze_window_bg">#232629</color>
+    <color name="breeze_window_bg_alt">#1F2225</color>
+    <color name="breeze_panel_bg">#EB1B1E20</color>
+    <color name="breeze_panel_solid">#1B1E20</color>
+    <color name="breeze_header_active">#31363B</color>
+    <color name="breeze_header_inactive">#232629</color>
+    <color name="breeze_surface">#2A2E32</color>
+    <color name="breeze_surface_elevated">#31363B</color>
+    <color name="breeze_surface_hover">#3A4046</color>
+    <color name="breeze_border">#42474D</color>
+    <color name="breeze_border_subtle">#33383D</color>
+
+    <color name="breeze_accent">#3DAEE9</color>
+    <color name="breeze_accent_dark">#2980B9</color>
+    <color name="breeze_accent_soft">#263DAEE9</color>
+
+    <color name="breeze_text">#EFF0F1</color>
+    <color name="breeze_text_secondary">#BDC3C7</color>
+    <color name="breeze_text_muted">#7F8C8D</color>
+
+    <color name="breeze_danger">#DA4453</color>
+    <color name="breeze_success">#27AE60</color>
+    <color name="breeze_warning">#FDBC4B</color>
+
+    <color name="ic_launcher_bg">#1D2125</color>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- KDE Plasma-inspired geometric hexagon + window emblem -->
+    <path
+        android:fillColor="#3DAEE9"
+        android:pathData="M24,6 L39,14.5 L39,33.5 L24,42 L9,33.5 L9,14.5 Z" />
+    <path
+        android:fillColor="#2980B9"
+        android:pathData="M24,6 L39,14.5 L39,33.5 L24,24 Z" />
+    <path
+        android:fillColor="#EFF0F1"
+        android:pathData="M15,17 C15,15.9 15.9,15 17,15 L31,15 C32.1,15 33,15.9 33,17 L33,31 C33,32.1 32.1,33 31,33 L17,33 C15.9,33 15,32.1 15,31 Z M17.5,20.5 L17.5,30.5 L30.5,30.5 L30.5,20.5 Z" />
+    <path
+        android:fillColor="#3DAEE9"
+        android:pathData="M19,23 L23,23 L23,29 L19,29 Z M25,23 L29,23 L29,25.5 L25,25.5 Z M25,27 L29,27 L29,29 L25,29 Z" />
+</vector>
