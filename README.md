@@ -2,8 +2,8 @@
 
 متصفح أصلي لنظام **Android TV / Google TV** بـ **Kotlin و WebView** وواجهة سطح مكتب مستوحاة من **KDE Plasma Breeze Dark**، مصمم للعمل بالماوس والكيبورد مع تشغيل المواقع كتطبيقات مستقلة وإجبار المواقع على وضع سطح المكتب.
 
-## التحميل المباشر
-انتقل إلى صفحة [Releases](https://github.com/Losi1305/PlasmaTVBrowser/releases/latest) لتحميل أحدث ملف `PlasmaTVBrowser-v1.0.0.apk`.
+## التحميل المباشر (APK — 4.3 MB)
+**[تحميل PlasmaTVBrowser-v1.0.0.apk مباشرة](https://github.com/Losi1305/PlasmaTVBrowser/raw/main/releases/PlasmaTVBrowser-v1.0.0.apk)**
 
 ## أبرز المميزات
 - نوافذ عائمة متعددة قابلة للسحب، التكبير/التصغير، الإغلاق، تغيير الحجم من الحواف والزوايا، والمحاذاة (Snap).
